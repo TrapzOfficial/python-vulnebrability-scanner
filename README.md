@@ -16,5 +16,5 @@ A comprehensive Python-based web vulnerability scanner for testing websites for 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/vulnscanner.git
-cd vulnscanner
+
+clone this
